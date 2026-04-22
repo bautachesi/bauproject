@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bauproject</title>
+    <link rel="icon" type="image/png" href="bp-logo.png">
+    <link rel="stylesheet" href="index-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo-container">
+            <img src="bp-text.png" alt="BauProject" class="logo">
+        </div>
+        <nav class="nav-buttons">
+            <button class="nav-btn active" data-section="inicio" autofocus>
+                <span class="material-symbols-outlined">home</span>
+                Inicio
+            </button>
+            <button class="nav-btn" data-section="juegos">
+                <span class="material-symbols-outlined">sports_esports</span>
+                Juegos
+            </button>
+            <button class="nav-btn" data-section="programas">
+                <span class="material-symbols-outlined">apps</span>
+                Programas
+            </button>
+            <button class="nav-btn" data-section="informacion">
+                <span class="material-symbols-outlined">info</span>
+                Información
+            </button>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Sección Inicio -->
+        <section class="section active" id="inicio">
+            
+            <!-- Tabla Mas Populares -->
+            <div class="popular-table">
+                <div class="table-content">
+                    <div class="table-header">
+                        <span class="material-symbols-outlined fire-icon">local_fire_department</span>
+                        <div class="header-text">
+                            <h1 class="table-title">Mas Populares</h1>
+                            <p class="table-subtitle">Todos los juegos optimizados para bajo rendimiento.</p>
+                        </div>
+                    </div>
+                    <div class="games-list">
+                        
+                        <div class="game-card">
+                            <img src="gd-min.png" alt="Geometry Dash" class="game-thumb">
+                            <div class="game-info">
+                                <h2 class="game-title">Geometry Dash <span class="version">2.2</span></h2>
+                                <a href="https://drive.google.com/uc?export=download&id=18xt2HFKhoAEj-A2vD8tLOJ6jHmGiu4cG" target="_blank" class="download-btn">
+                                    <span class="material-symbols-outlined">download</span>
+                                    Descargar
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="game-card">
+                            <img src="halflife-min.png" alt="Half Life 2" class="game-thumb">
+                            <div class="game-info">
+                                <h2 class="game-title">Half Life <span class="version">2</span></h2>
+                                <a href="https://drive.google.com/uc?export=download&id=1qw9hKfPerVU189F3ISYz_GGMjzdR-YlC" target="_blank" class="download-btn">
+                                    <span class="material-symbols-outlined">download</span>
+                                    Descargar
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="game-card">
+                            <img src="swat4-min.png" alt="S.W.A.T. 4" class="game-thumb">
+                            <div class="game-info">
+                                <h2 class="game-title">S.W.A.T. <span class="version">4</span></h2>
+                                <a href="https://drive.google.com/uc?export=download&id=1N0J_fGIYalZSv6tTxnW5NgGbPaTMFnXN" target="_blank" class="download-btn">
+                                    <span class="material-symbols-outlined">download</span>
+                                    Descargar
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra de búsqueda -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" class="search-input" id="searchInput" placeholder="Buscar juegos o programas...">
+                    <span class="material-symbols-outlined search-icon">search</span>
+                </div>
+            </div>
+
+            <!-- Grid de juegos -->
+            <div class="games-grid" id="gamesGrid">
+                
+                <div class="grid-item" data-name="geometry dash 2.2">
+                    <img src="gd-min.png" alt="Geometry Dash" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">Geometry Dash <span class="version">2.2</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=18xt2HFKhoAEj-A2vD8tLOJ6jHmGiu4cG" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid-item" data-name="half life 2">
+                    <img src="halflife-min.png" alt="Half Life 2" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">Half Life <span class="version">2</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=1qw9hKfPerVU189F3ISYz_GGMjzdR-YlC" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid-item" data-name="portal 1">
+                    <img src="portal1-min.png" alt="Portal 1" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">Portal <span class="version">1</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=1PnS0QhQIzJJVDPWsJwv_JCfJp4qKcaAB" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid-item" data-name="swat 4">
+                    <img src="swat4-min.png" alt="S.W.A.T. 4" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">S.W.A.T. <span class="version">4</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=1N0J_fGIYalZSv6tTxnW5NgGbPaTMFnXN" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid-item" data-name="mk 9">
+                    <img src="mk9-min.png" alt="MK 9" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">MK: <span class="version">9</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=13FNzioUoktX-rmLRaULIe52_GPK_qXPX" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Sección Juegos -->
+        <section class="section" id="juegos">
+            
+            <!-- Barra de búsqueda -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" class="search-input" id="searchInputJuegos" placeholder="Buscar juegos o programas...">
+                    <span class="material-symbols-outlined search-icon">search</span>
+                </div>
+            </div>
+
+            <!-- Tabla de título Juegos -->
+            <div class="section-banner banner-juegos">
+                <div class="banner-content">
+                    <h1 class="banner-title">Juegos Optimizados</h1>
+                </div>
+            </div>
+
+            <!-- Grid de juegos (más grande) -->
+            <div class="games-grid games-grid-large" id="gamesGridJuegos">
+                
+                <div class="grid-item" data-name="geometry dash 2.2">
+                    <img src="gd-min.png" alt="Geometry Dash" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">Geometry Dash <span class="version">2.2</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=18xt2HFKhoAEj-A2vD8tLOJ6jHmGiu4cG" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid-item" data-name="half life 2">
+                    <img src="halflife-min.png" alt="Half Life 2" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">Half Life <span class="version">2</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=1qw9hKfPerVU189F3ISYz_GGMjzdR-YlC" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid-item" data-name="swat 4">
+                    <img src="swat4-min.png" alt="S.W.A.T. 4" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">S.W.A.T. <span class="version">4</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=1N0J_fGIYalZSv6tTxnW5NgGbPaTMFnXN" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid-item" data-name="portal 1">
+                    <img src="portal1-min.png" alt="Portal 1" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">Portal <span class="version">1</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=1PnS0QhQIzJJVDPWsJwv_JCfJp4qKcaAB" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid-item" data-name="mk 9">
+                    <img src="mk9-min.png" alt="MK 9" class="grid-thumb">
+                    <div class="grid-content">
+                        <h3 class="grid-title">MK: <span class="version">9</span></h3>
+                        <a href="https://drive.google.com/uc?export=download&id=13FNzioUoktX-rmLRaULIe52_GPK_qXPX" target="_blank" class="grid-download-btn">
+                            <span class="material-symbols-outlined">download</span>
+                            Descargar
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Sección Programas -->
+        <section class="section" id="programas">
+            
+            <!-- Barra de búsqueda -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" class="search-input" id="searchInputProgramas" placeholder="Buscar juegos o programas...">
+                    <span class="material-symbols-outlined search-icon">search</span>
+                </div>
+            </div>
+
+            <!-- Tabla de título Programas -->
+            <div class="section-banner banner-programas">
+                <div class="banner-content">
+                    <h1 class="banner-title">Programas Optimizados</h1>
+                </div>
+            </div>
+
+            <!-- Mensaje sin programas -->
+            <div class="empty-message">
+                <p class="empty-text">Aun no he optimizado programas.</p>
+            </div>
+
+        </section>
+
+        <!-- Sección Información -->
+        <section class="section" id="informacion">
+            <div class="info-container">
+                <h1 class="info-title">Información importante:</h1>
+                <p class="info-text">
+                    ¡Hola! Mi nombre es Bautista Monachesi y soy el creador de BauProject. 
+                    Decidí programar esta página porque sé lo frustrante que puede ser tener una computadora 
+                    de gama baja y no poder disfrutar de juegos o programas por falta de recursos. 
+                    He pasado por eso mismo, así que quise crear un espacio donde todos puedan acceder 
+                    a software optimizado sin importar las especificaciones de su PC.
+                    <br><br>
+                    BauProject nació con la idea de ayudar a la comunidad de gamers y creadores de contenido 
+                    que no cuentan con equipos de alto rendimiento. Todos los juegos y programas que encontrarás 
+                    aquí han sido probados y optimizados para funcionar en computadoras con pocos recursos.
+                    <br><br>
+                    Pronto se agregarán más programas y videojuegos para computadoras de gama baja. 
+                    Estoy constantemente trabajando en nuevas optimizaciones y buscando software que pueda 
+                    ser útil para todos. ¡Mantente atento a las actualizaciones!
+                </p>
+                
+                <h2 class="info-subtitle">¿Te interesa ayudar?</h2>
+                
+                <button class="mercadopago-btn" id="mercadopagoBtn">
+                    <img src="Mercadopago.png" alt="Mercado Pago" class="mercadopago-logo">
+                    <div class="mercadopago-text">
+                        <span class="mercadopago-title">Mercado pago</span>
+                        <span class="mercadopago-subtitle">Para donar</span>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal Mercado Pago -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <p class="modal-text">Alias: bauta.22</p>
+            <p class="modal-joke">3000$ Para un alfajor</p>
+        </div>
+    </div>
+
+    <script src="index-script.js"></script>
+</body>
+</html>
